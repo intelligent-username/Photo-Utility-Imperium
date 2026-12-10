@@ -215,7 +215,6 @@ def create_standard_blank_pdf(page_size_name, file_bytes=None, is_pdf_input=Fals
         print(f"create_standard_blank_pdf failed for '{page_size_name}': {e}")
         traceback.print_exc()
         try:
-            import fitz
             name2 = str(page_size_name or "").upper()
             is_letter2 = "LETTER" in name2 or "US" in name2
             w2, h2 = LETTER if is_letter2 else A4
